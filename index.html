@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBlog - Share Your Thoughts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">My<span>Blog.</span></div>
+
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#blogs">Explore</a>
+        </nav>
+
+        <a href="#create" class="nav-button">Write a Blog +</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MYBLOG</p>
+            <h1>Ideas worth sharing.<br><span>Stories worth reading.</span></h1>
+            <p class="hero-description">
+                A place to share your thoughts, experiences and ideas
+                with the world. Start writing your story today.
+            </p>
+            <a href="#create" class="primary-button">Start Writing →</a>
+        </div>
+
+        <div class="hero-decoration">
+            <div class="decoration-card">
+                <span class="decoration-icon">✍️</span>
+                <h3>Your story matters.</h3>
+                <p>Write. Share. Inspire.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Blog Section -->
+    <section class="create-section" id="create">
+        <div class="section-heading">
+            <p class="eyebrow">CREATE SOMETHING NEW</p>
+            <h2>Write your story</h2>
+            <p>Have something to share? Publish your thoughts here.</p>
+        </div>
+
+        <form id="blogForm" class="blog-form">
+            <div class="form-group">
+                <label for="title">Blog Title</label>
+                <input type="text" id="title"
+                    placeholder="Enter an interesting title..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="author">Author Name</label>
+                <input type="text" id="author"
+                    placeholder="Enter your name..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="content">Your Content</label>
+                <textarea id="content" rows="5"
+                    placeholder="Start writing your thoughts..." required></textarea>
+            </div>
+
+            <button type="submit" class="primary-button publish-button">
+                Publish Blog →
+            </button>
+        </form>
+    </section>
+
+    <!-- Blog Posts Section -->
+    <section class="blogs-section" id="blogs">
+        <div class="blogs-header">
+            <div>
+                <p class="eyebrow">DISCOVER STORIES</p>
+                <h2>Latest Blog Posts</h2>
+                <p>Explore thoughts and ideas from our writers.</p>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput"
+                    placeholder="Search blogs...">
+            </div>
+        </div>
+
+        <div id="blogList" class="blog-grid">
+            <!-- Blog posts will appear here -->
+        </div>
+
+        <p id="emptyMessage" class="empty-message">
+            No blog posts yet. Be the first to publish!
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">My<span>Blog.</span></div>
+        <p>Share your thoughts. Inspire the world.</p>
+        <p class="copyright">© 2026 MyBlog. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

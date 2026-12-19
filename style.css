@@ -1,0 +1,451 @@
+
+/* ---------- General Reset ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f8f9fc;
+    color: #202438;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+/* ---------- Navigation ---------- */
+
+.navbar {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeF3;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #6855e8;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #777b8d;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #6855e8;
+}
+
+.nav-button {
+    background: #6855e8;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: #5140cb;
+    transform: translateY(-2px);
+}
+
+/* ---------- Hero Section ---------- */
+
+.hero {
+    min-height: 480px;
+    padding: 75px 10%;
+    background: linear-gradient(120deg, #eeebff, #f8f7ff 65%, #e9e5ff);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.eyebrow {
+    color: #6855e8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 57px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+    color: #202438;
+}
+
+.hero h1 span {
+    color: #6855e8;
+}
+
+.hero-description {
+    max-width: 510px;
+    color: #777b8d;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-block;
+    border: none;
+    background: #6855e8;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-decoration {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: #ded8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.decoration-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(70, 55, 150, 0.12);
+    transform: rotate(4deg);
+    text-align: center;
+}
+
+.decoration-icon {
+    font-size: 42px;
+}
+
+.decoration-card h3 {
+    margin: 12px 0 5px;
+    font-size: 18px;
+}
+
+.decoration-card p {
+    color: #888;
+    font-size: 13px;
+}
+
+/* ---------- Create Blog Section ---------- */
+
+.create-section {
+    padding: 85px 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.blogs-header h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+.section-heading > p:last-child,
+.blogs-header > div > p:last-child {
+    color: #888b9a;
+    font-size: 14px;
+}
+
+.blog-form {
+    background: white;
+    padding: 35px;
+    border: 1px solid #eeeef4;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(30, 35, 70, 0.04);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #e1e2eb;
+    border-radius: 8px;
+    outline: none;
+    background: #fcfcfe;
+    font-size: 14px;
+    color: #202438;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #6855e8;
+    box-shadow: 0 0 0 3px rgba(104, 85, 232, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.publish-button {
+    width: 100%;
+}
+
+/* ---------- Blog Posts Section ---------- */
+
+.blogs-section {
+    padding: 75px 8%;
+    background: white;
+}
+
+.blogs-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 270px;
+    padding: 12px 15px;
+    border: 1px solid #e3e3eb;
+    border-radius: 8px;
+}
+
+.search-box span {
+    font-size: 22px;
+    color: #888;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.blog-card {
+    padding: 25px;
+    border: 1px solid #eeeef4;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: 0.3s;
+    overflow-wrap: anywhere;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(30, 35, 70, 0.07);
+}
+
+.blog-card h3 {
+    font-size: 19px;
+    margin: 12px 0;
+    line-height: 1.4;
+}
+
+.blog-card p {
+    color: #777b8d;
+    font-size: 14px;
+}
+
+.blog-meta {
+    color: #999bad;
+    font-size: 12px;
+}
+
+.blog-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid #eeeef4;
+}
+
+.blog-actions button {
+    border: none;
+    background: #f1efff;
+    color: #6855e8;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.blog-actions button:hover {
+    background: #e4e0ff;
+}
+
+.blog-actions .delete-button {
+    background: #fff0f0;
+    color: #e05252;
+}
+
+.blog-actions .delete-button:hover {
+    background: #ffe0e0;
+}
+
+.empty-message {
+    text-align: center;
+    color: #999;
+    padding: 40px 10px;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    background: #202438;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer .logo {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #b4b6c4;
+    font-size: 13px;
+}
+
+footer .copyright {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width: 900px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-decoration {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 0 5%;
+        height: 70px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .nav-button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-decoration {
+        width: 200px;
+        height: 200px;
+    }
+
+    .blogs-section {
+        padding: 55px 6%;
+    }
+
+    .blogs-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-form {
+        padding: 22px;
+    }
+
+    .section-heading h2,
+    .blogs-header h2 {
+        font-size: 27px;
+    }
+}
